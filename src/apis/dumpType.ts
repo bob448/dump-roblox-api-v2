@@ -6,12 +6,12 @@ export interface ClassMember {
         Read: string;
         Write: string;
     };
-    Serialization: {
+    Serialization?: {
         CanLoad: boolean;
         CanSave: boolean;
     };
     ThreadSafety: string;
-    ValueType: {
+    ValueType?: {
         Category: string;
         Name: string;
     };
@@ -22,7 +22,7 @@ export interface Class {
     MemoryCategory: string;
     Name: string;
     Superclass: string;
-    Tags: string[];
+    Tags?: string[];
 }
 
 export interface EnumItem {
