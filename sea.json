@@ -1,0 +1,7 @@
+{
+    "main": "./dist/js/index.js",
+    "mainFormat": "module",
+    "output": "./dist/binary/app",
+    "disableExperimentalSEAWarning": true,
+    "useVfs": true
+}

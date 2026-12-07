@@ -1,0 +1,33 @@
+{
+    "name": "dump-roblox-api",
+    "version": "1.0.0",
+    "main": "./dist/js/index.js",
+    "types": "./dist/js/index.d.ts",
+    "license": "MIT",
+    "type": "module",
+    "devDependencies": {
+        "@types/debug": "4.1.13",
+        "@types/node": "26.6.11",
+        "rimraf": "6.1.4",
+        "typescript": "7.0.2"
+    },
+    "scripts": {
+        "build": "pnpm tsc -b",
+        "start": "pnpm build && node .",
+        "dev:start": "node --watch .",
+        "clean": "pnpx rimraf -i ./dist/js/ && pnpx rimraf -i ./dist/binary",
+        "compile": "pnpm build && node --build-sea ./sea.json",
+        "dev:build": "pnpm tsc --watch",
+        "test": "pnpm build && node ./dist/js/tests/run.js"
+    },
+    "exports": {
+        ".": "./dist/js/index.js",
+        "./say_hello": "./dist/js/say_hello.js"
+    },
+    "bin": "./dist/js/index.js",
+    "dependencies": {
+        "chalk": "6.0.1",
+        "commander": "15.1.0",
+        "ora": "10.0.0"
+    }
+}
