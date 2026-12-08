@@ -8,6 +8,7 @@
     "devDependencies": {
         "@types/debug": "4.1.13",
         "@types/node": "26.6.11",
+        "formatters": "github:bob448/formatters",
         "rimraf": "6.1.4",
         "typescript": "7.0.2"
     },
@@ -21,8 +22,7 @@
         "test": "pnpm build && node ./dist/js/tests/run.js"
     },
     "exports": {
-        ".": "./dist/js/index.js",
-        "./say_hello": "./dist/js/say_hello.js"
+        ".": "./dist/js/index.js"
     },
     "bin": "./dist/js/index.js",
     "dependencies": {

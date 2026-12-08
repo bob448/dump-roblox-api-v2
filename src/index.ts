@@ -6,7 +6,8 @@ import { Logger } from "./utils/logging.js";
 import { parseArgs } from "./program.js";
 import chalk from "chalk";
 import { getStudioApiDump } from "./apis/dump.js";
-import { formatApiDump } from "./utils/apiDumpFormatter.js";
+import { LuaFormatter } from "formatters/builtin";
+import { format } from "formatters";
 
 parseArgs();
 
@@ -34,7 +35,7 @@ logger.log(
 
 getStudioApiDump(studioVersion)
     .then((apiDump) => {
-        console.log(formatApiDump(apiDump, options));
+        console.log(format(apiDump, new LuaFormatter()));
     })
     .catch((err) => {
         console.log(
