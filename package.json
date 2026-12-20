@@ -1,5 +1,5 @@
 {
-    "name": "dump-roblox-api",
+    "name": "drapi",
     "version": "1.0.0",
     "main": "./dist/js/index.js",
     "types": "./dist/js/index.d.ts",
