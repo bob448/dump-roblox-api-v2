@@ -13,11 +13,11 @@
         "typescript": "7.0.2"
     },
     "scripts": {
-        "build": "pnpm tsc -b",
+        "build": "tsc -b",
         "start": "pnpm build && node .",
         "dev:start": "node --watch .",
-        "clean": "pnpx rimraf -i ./dist/js/ && pnpx rimraf -i ./dist/binary",
-        "dev:build": "pnpm tsc --watch",
+        "clean": "rimraf -i ./dist",
+        "dev:build": "tsc --watch",
         "test": "pnpm build && node ./dist/js/tests/run.js",
         "prepare": "pnpm build"
     },
