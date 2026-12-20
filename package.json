@@ -8,6 +8,8 @@
     "devDependencies": {
         "@types/debug": "4.1.13",
         "@types/node": "26.6.11",
+        "@yao-pkg/pkg": "6.26.3",
+        "esbuild": "0.28.2",
         "formatters": "github:bob448/formatters",
         "rimraf": "6.1.4",
         "typescript": "7.0.2"
@@ -17,6 +19,9 @@
         "start": "pnpm build && node .",
         "dev:start": "node --watch .",
         "clean": "rimraf -i ./dist",
+        "bundle:base": "esbuild --platform=node --format=esm",
+        "bundle": "pnpm bundle:base --bundle --outfile=./dist/bundled/index.js .",
+        "compile": "pnpm bundle && pkg ./dist/bundled/index.js -o ./dist/binary/index",
         "dev:build": "tsc --watch",
         "test": "pnpm build && node ./dist/js/tests/run.js",
         "prepare": "pnpm build"

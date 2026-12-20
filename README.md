@@ -15,8 +15,10 @@
 ## Usage
 
 - Run `pnpm add -g "https://github.com/bob448/dump-roblox-api-v2.git"` to install it from the git repo globally to your PATH to enable usage in the command line.
+- Or compile it into a binary, or download a pre-built binary from github releases.
 - Run `dump-roblox-api --help` to see command usage.
 
 ## Building
 
 - To build the project, simply run `pnpm build`.
+- To compile the project into a binary, run `pnpm compile`.
