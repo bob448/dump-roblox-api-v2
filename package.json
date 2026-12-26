@@ -24,7 +24,7 @@
         "compile": "pnpm bundle && pkg ./dist/bundled/index.js -o ./dist/binary/index",
         "dev:build": "tsc --watch",
         "test": "pnpm build && node ./dist/js/tests/run.js",
-        "prepack": "pnpm build"
+        "prepare": "pnpm build"
     },
     "exports": {
         ".": "./dist/js/index.js"
